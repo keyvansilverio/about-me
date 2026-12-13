@@ -1,107 +1,78 @@
 # Keyvan Silverio Monteiro
 
-##  ☁️ IT Coordinator | Cloud & DevOps | SRE | Senior System Engineer
-
-Email:  keyvansilveriomonteiro@gmail.com 
-
-[![](https://raw.github.com/github/media/master/octocats/blacktocat-32.png)](https://github.com/keyvansilverio)
-[![](https://cdn3.iconfinder.com/data/icons/socialnetworking/32/linkedin.png)](https://www.linkedin.com/in/keyvan-silverio-monteiro-88b44077/)
-
+**IT Leader @ Serasa Experian** · **Cloud & Platform Engineering** · **SRE & DevOps** · **Applied AI (AIOps)**  
+São Paulo, Brazil · [Interactive Portfolio (PT-BR / EN)](https://keyvansilverio.github.io/about-me/) · [LinkedIn](https://www.linkedin.com/in/keyvan-silverio-monteiro/) · [GitHub](https://github.com/keyvansilverio) · [Email](mailto:keyvansilveriomonteiro@gmail.com)
 
 ---
-### Resumo
 
-Sou um profissional apaixonado pelo que faz, esforçado e dedicado nas tarefas em que realizo.
-Atuo na área de TI desde 2009, especialista em Infraestrutura e sistemas Linux/Unix.
+## Executive Summary
 
-Estou sempre em busca de desenvolvimento profissional contínuo, isso faz com que eu busque novos conhecimentos, treinamentos e revisão daquilo do que já aprendi ao longo do tempo, para aperfeiçoar cada vez mais minhas skills técnicas e pessoais.
+Technology leader with continuous experience since **2009** in mission-critical environments across **fintech, healthtech, industry, and telecommunications**. At **Serasa Experian**, I lead engineering teams, budget and contract governance, stakeholder alignment, and architectural decisions across **AWS, Kubernetes, SaaS, and microservices**—prioritizing availability, resilience, observability, security, and operational efficiency.
 
-Meu resultado de temperamento comportamental na ferramenta DISC é = CD
+My focus is transforming traditional infrastructure operations into **product-oriented engineering platforms** driven by clear metrics, Infrastructure as Code, and continuous improvement, while advancing **Applied AI in IT Operations (AIOps)** through intelligent automation, toil reduction, smart runbooks, and data-backed decision support.
 
-Minhas principais habilidades são em: Administração de Servidores/Aplicações distribuídas em plataforma Linux/Unix,
-desenvolvimento de rotinas automatizadas, troubleshooting para identificar degradação dos sistemas e
-busca por novas soluções para complementar a plataforma atual.
-
-Não tenho medo de novos desafios, vejo isso como “sair da zona de conforto”, e amadurecimento profissional/pessoal, na
-verdade é o combustível ideal para me motivar e continuar fazendo o que sempre fiz.
-Estou sempre disponível para auxiliar os colegas de trabalho “offwork”, minhas maiores experiências em crises ocorreram de madrugada e aos finais de semana.
-
-Por fim, sou uma pessoa bem tranquila e grata por tudo que construi até aqui e isso é só o começo de uma jornada sem fim, vamos juntos!
-
-### `Área de atuação`
-
-- DevOps
-- SRE
-- Cloud Specialist
-- Senior System Engineer
+> **Resumo Executivo (PT-BR):** Líder de TI com atuação desde 2009 em ambientes de alta criticidade (fintechs, healthtechs, indústria e telecom). Na Serasa Experian, atuo na gestão de pessoas, contratos, orçamento e decisões arquiteturais em AWS, Kubernetes, SaaS e microsserviços, conduzindo a evolução de operações para plataformas orientadas a produto e iniciativas de AIOps.
 
 ---
-### Skills
 
-**Preferência por**: Linux, AWS, Terraform, Gitlab 
+## Leadership & Core Pillars
 
-- **Cloud**: AWS, Azure, GCP
-- **CI/CD**: Gitlab, Azure DevOps, Jenkins
-- **IaC**:   Terraform, Ansible, Chef
-- **Containers**:    Docker, Kubernetes
-- **Linguagem**:    Python, Shell
+- **Engineering Leadership & Governance:** People development, goal/OKR alignment with business areas, agile ceremonies, project delivery, vendor/contract management, and budget governance.
+- **Cloud & Platform Engineering:** Architectural ownership across AWS and multi-cloud environments, Kubernetes cluster lifecycle and migrations, Istio Service Mesh, API gateways, Open Banking, and microservices integration.
+- **SRE, Observability & Resilience:** End-to-end telemetry, APM, and alerting (Dynatrace, Datadog, New Relic), Infrastructure as Code (Terraform, Ansible), and CI/CD governance (Jenkins, GitLab).
+- **Applied AI & AIOps:** Practical adoption of AI in IT operations—intelligent automation, toil elimination, smart runbooks, and data-driven operational decision-making.
 
 ---
-### Experiência
 
-### Banco Inter
+## Tech Stack & Architecture
 
-##### Clpud Specialist | SRE - Abril 2021 - Atual
-
-Como SRE no Inter, executo as seguintes tarefas: Configuração e implantação de recusrsos em Nuvem (AWS) através de IaC utilizando Terraform e Ansible. Configuração e implantação de esteira de CI/CD utilizando Gitlab, Suporte N3 ao ambiente de produção, com produtos como: EKS, ECS, S3, EC2 etc. Owner de FinOps do time.
-
-Configuração e automação de serviços como:
-- Cloud and Apps Architecture
-- Gitlab - CI \ CD
-- AWS
-- K8S
-- Various web servers topologies (Apache, NGINX)
-- Mysql replication with auto failover
-- Mongodb cluster with shardes
-- Redis replication with auto failover
-- Load balancing with dns and haproxy
-- etc
-
-### Mandic Cloud Solution
-
-##### Senior DevOps Engineer - Agosto 2020 - Abril 2021
-
-Prestando serviço para um grande banco digital, localizado em MG executo as seguintes tarefas: Configuração e implantação de recusrsos em Nuvem (AWS) através de IaC utilizando Terraform e Ansible. Configuração e implantação de esteira de CI/CD utilizando Gitlab, Suporte N3 ao ambiente de produção, com produtos como: EKS, ECS, S3, EC2 etc.
-
-Configuração e automação de serviços como:
-- Cloud and Apps Architecture
-- Gitlab - CI \ CD
-- AWS
-- K8s
-- various web servers topologies
-- mysql replication with auto failover
-- mongodb cluster with shardes
-- redis replication with auto failover
-- load balancing with dns and haproxy
-- etc
-
-### Yamaha
-
-##### Cloud Specialist - Agosto 2019 - Agosto 2020
-
-Gerenciamento da infraestrutura em Cloud (AWS, Azure, OCI e GCP) desenvolvimento de pipelines e jobs de CI/CD, automação das rotinas manuais e desenvolvimento de scripts, arquitetura de sistemas para a infraestrutura ágil, suporte n3 ao time de infraestrutura e sustentação SER do e-commerce Blu Store.
-
-### BTG Pactual
-
-##### DevOps Engineer - Maio 2019 - Agosto 2019
-
-Implantação de esteira DevOps e automação de scripts, IaC e administração do ambiente em Cloud (AWS, Azure e IBM) Suporte n3 nas eventuais falhas na plataforma, desenvolvimento de rotinas e procedimentos para equipe de n2, melhoria continua no gerenciamento da plataforma Web buscando novas soluções no mercado, auxílio a equipe de Desenvolvimento para troubleshooting de problemas, tunning de servidores, orquestração de ambientes com contâiners Docker.
+| Domain | Capabilities & Technologies |
+| :--- | :--- |
+| **Leadership & Governance** | People Management, Budget & Contracts, OKRs & Performance Metrics, IT Policy Implementation, Agile Delivery, Internal Enablement |
+| **Cloud & Orchestration** | AWS (EKS, ECS, EC2, S3), Microsoft Azure, GCP, Kubernetes (Control Plane & Migrations), Istio Service Mesh, Docker, API Gateways |
+| **IaC, Automation & CI/CD** | Terraform, Ansible, GitLab CI/CD, Jenkins, Git, Python, Go, Bash / Shell |
+| **Observability & SRE** | Dynatrace (APM & Dashboards), Datadog, New Relic, Linux/Unix Systems, L3 Incident Management, Resilient Platform Design |
 
 ---
-### Formação
 
-##### Engenharia de Computação - São Paulo - 2017 - 2021
+## Career Highlights
 
-*Universidade São Judas Tadeu*  
+- **Serasa Experian** — *IT Leader* (`Dec 2023 – Present`) · *Tech Lead* (`Sep 2023 – Dec 2023`)  
+  Leading engineering people development, budget/contract management, business goal alignment, and cloud-native architectural governance across AWS, Kubernetes, Istio Service Mesh, IaC automation, Jenkins CI/CD, and Dynatrace/Datadog observability.
+- **Inter** — *SRE Specialist* (`Apr 2021 – Jun 2023`)  
+  Managed AWS cloud infrastructure, Gateways, Open Banking, and microservices integration; led Kubernetes migrations, Istio Service Mesh rollout, IaC automation (Python, Bash, Ansible, Go) with GitLab CI/CD, and New Relic observability.
+- **Mandic Cloud Solutions** — *SRE Consultant* (`Sep 2020 – Apr 2021`)  
+  Delivered AWS IaC (Terraform, Ansible), GitLab CI/CD pipelines, and L3 SRE production support (EKS, ECS, S3, EC2) for a large digital banking environment.
+- **Grupo Yamaha Brasil** — *Cloud Specialist* (`Aug 2019 – Aug 2020`)  
+  Multi-cloud administration (AWS, Azure), CI/CD pipelines, agile systems architecture, and SRE support for the Blu Store e-commerce platform.
+- **BTG Pactual** — *DevOps Engineer* (`May 2019 – Jul 2019`) · **Sharecare Brasil** — *Senior System Engineer* (`May 2018 – May 2019`)  
+  Multi-cloud DevOps automation (AWS, Azure, GCP), Docker/Kubernetes orchestration, and L3 platform reliability engineering.
+- **Infrastructure Foundation (`2010 – 2018`)** — *Trestto, TLD Teledata, XP Investimentos, Handphone, IP Force, Grupo Encanto Telecom*  
+  Deep foundation in Linux/Unix systems, networking, perimeter security, MySQL, IP telephony, and mission-critical N2/N3 operations.
 
-- Engenharia de computação é o ramo da engenharia que lida com a realização de projeto e construção de computadores e de sistemas que integram hardware e software, viabilizando a produção de novas máquinas e de equipamentos computacionais para serem utilizados em diversos setores.
+---
+
+## Selected Public Repositories
+
+- [`quant-tree-turnover-infra`](https://github.com/keyvansilverio/quant-tree-turnover-infra) — Declarative Terraform (HCL) IaC and deployment automation for [`quant-tree-turnover`](https://github.com/keyvansilverio/quant-tree-turnover) (Python / GBDT engine).
+- [`curso-aws-com-terraform`](https://github.com/keyvansilverio/curso-aws-com-terraform) — Structured AWS + Terraform Infrastructure-as-Code labs and training materials.
+- [`Terraform-AzureBR`](https://github.com/keyvansilverio/Terraform-AzureBR) — Reusable Terraform modules for cloud resource provisioning.
+
+---
+
+## Education & Certifications
+
+- **Bachelor of Computer Science** — Universidade Anhembi Morumbi (`2023 – 2025`)
+- **Bachelor of Computer Engineering** — Faculdade Eniac (`2017 – 2021`)
+- **Computer Graphics Technician** — Grupo Educacional Drummond (`2014 – 2015`)
+- **Bachelor of Architecture and Urbanism** — UNINOVE (`2010 – 2015`)
+- **Certifications:** Microsoft Azure Fundamentals (AZ-900) · DevOps Essentials · Linux Security SysAdmin in Cloud · Linux Fundamentals in Cloud · Linux Beginners in Cloud
+- **Languages:** Portuguese (Native/Bilingual) · English (Professional Working) · Spanish (Limited Working)
+
+---
+
+## Connect
+
+- **Portfolio:** [keyvansilverio.github.io/about-me](https://keyvansilverio.github.io/about-me/)
+- **LinkedIn:** [linkedin.com/in/keyvan-silverio-monteiro](https://www.linkedin.com/in/keyvan-silverio-monteiro/)
+- **Email:** [keyvansilveriomonteiro@gmail.com](mailto:keyvansilveriomonteiro@gmail.com)
